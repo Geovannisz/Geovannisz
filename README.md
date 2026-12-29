@@ -33,7 +33,7 @@ My journey is guided by curiosity and the search for practical and innovative so
 
 
 In addition, I maintain a diversified role in scientific dissemination and education projects:
-- 🎥 Founder of the YouTube Channel [Dois Físicos e um Vetor](https://www.youtube.com/@doisfisicos) *(858,378 views)*
+- 🎥 Founder of the YouTube Channel [Dois Físicos e um Vetor](https://www.youtube.com/@doisfisicos) *(850k+ views)*
 - 🔭 Administrator of the Facebook Group [Astronomia e Astrofísica](https://www.facebook.com/groups/181112585774626) *(285k+ members)*
 - 📚 Creator, Promoter and Professor at [Curso Online de Física](https://github.com/Geovannisz/COF/blob/main/AulasGravadas.md) *(+30 students)*
 
